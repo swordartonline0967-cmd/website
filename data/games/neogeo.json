@@ -120,7 +120,7 @@
 {"id":"neogeo-119","title":"ワールドヒーローズ パーフェクト","date":"1995-06-30","publishers":["SNK"],"genres":["fighting"],"genreText":"ACT","note":"開発：ADK","wiki":"ワールドヒーローズ","source":"ネオジオのゲームタイトル一覧"},
 {"id":"neogeo-120","title":"ワールドヒーローズパーフェクト","date":"1995-07-21","publishers":["SNK"],"genres":["fighting"],"note":"開発：ADK","wiki":"ワールドヒーローズ","source":"ネオジオのゲームタイトル一覧"},
 {"id":"neogeo-121","title":"天外魔境 真伝","date":"1995-07-28","publishers":["ハドソン"],"developers":["ハドソン"],"genres":["fighting"],"genreText":"ACT","wiki":"天外魔境 真伝","wikidata":"Q1069294","source":"ネオジオのゲームタイトル一覧"},
-{"id":"neogeo-122","title":"対戦アイドル麻雀ファイナルロマンス2","date":"1995-08-25","publishers":["ビデオシステム"],"genres":["table"],"note":"ネオジオCD専用タイトル。MVS版以外からの移植作品。","wiki":"対戦アイドル麻雀ファイナルロマンス2","wikidata":"Q11458138","source":"ネオジオのゲームタイトル一覧"},
+{"id":"neogeo-122","title":"対戦アイドル麻雀ファイナルロマンス2","date":"1995-08-25","publishers":["ビデオシステム"],"developers":["ビデオシステム"],"genres":["table"],"note":"ネオジオCD専用タイトル。MVS版以外からの移植作品。","wiki":"対戦アイドル麻雀ファイナルロマンス2","wikidata":"Q11458138","source":"ネオジオのゲームタイトル一覧"},
 {"id":"neogeo-123","title":"ザ・キング・オブ・ファイターズ'95","date":"1995-09-01","publishers":["SNK"],"genres":["fighting"],"genreText":"ACT","wiki":"ザ・キング・オブ・ファイターズ","source":"ネオジオのゲームタイトル一覧"},
 {"id":"neogeo-124","title":"ザ・キング・オブ・ファイターズ'95","date":"1995-09-27","publishers":["SNK"],"genres":["fighting"],"wiki":"ザ・キング・オブ・ファイターズ","source":"ネオジオのゲームタイトル一覧"},
 {"id":"neogeo-125","title":"パルスター","date":"1995-09-28","publishers":["SNK"],"developers":["エイコム"],"genres":["shooting"],"genreText":"STG","wiki":"パルスター","wikidata":"Q3925547","source":"ネオジオのゲームタイトル一覧"},
